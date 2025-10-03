@@ -1,0 +1,16 @@
+# dependencias y build
+node_modules/
+dist/
+
+# entornos
+.env
+
+# vercel/local
+.vercel/
+.vscode/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
