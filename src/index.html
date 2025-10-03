@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseños Personalizados - Landing Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(to bottom, #ef4444, #fb923c);
+        }
+        
+        .header {
+            background-color: #ef4444;
+            padding: 1rem 2rem;
+        }
+        
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo {
+            width: 48px;
+            height: 48px;
+        }
+        
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        
+        .nav {
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .nav-button {
+            color: white;
+            background: none;
+            border: none;
+            text-decoration: underline;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-button:hover {
+            color: #fed7aa;
+        }
+        
+        .main {
+            padding: 2rem;
+            min-height: calc(100vh - 80px);
+            display: flex;
+            align-items: center;
+        }
+        
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .content {
+            max-width: none;
+        }
+        
+        .hero-title {
+            margin-bottom: 3rem;
+        }
+        
+        .hero-title h1 {
+            color: white;
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-title .underline {
+            text-decoration: underline;
+        }
+        
+        .hero-title h2 {
+            color: white;
+            font-size: 2.25rem;
+            line-height: 1.2;
+        }
+        
+        .bullet-points {
+            margin-bottom: 3rem;
+        }
+        
+        .bullet-point {
+            display: flex;
+            align-items: flex-start;
+            color: white;
+            font-size: 1.25rem;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        
+        .bullet-point span {
+            margin-right: 0.75rem;
+            flex-shrink: 0;
+        }
+        
+        .pricing-cta {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .pricing {
+            color: white;
+        }
+        
+        .pricing p {
+            font-size: 1.125rem;
+            line-height: 1.4;
+        }
+        
+        .cta-button {
+            background-color: #dc2626;
+            color: white;
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 0.375rem;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background-color: #b91c1c;
+        }
+        
+        .image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .image-container img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            object-fit: contain;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .main-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .hero-title h1 {
+                font-size: 3rem;
+            }
+            
+            .hero-title h2 {
+                font-size: 2rem;
+            }
+            
+            .bullet-point {
+                font-size: 1.125rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header {
+                padding: 1rem;
+            }
+            
+            .nav {
+                gap: 1rem;
+            }
+            
+            .nav-button {
+                font-size: 0.875rem;
+            }
+            
+            .main {
+                padding: 1.5rem;
+            }
+            
+            .hero-title h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-title h2 {
+                font-size: 1.75rem;
+            }
+            
+            .bullet-point {
+                font-size: 1rem;
+            }
+            
+            .pricing-cta {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .logo {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero-title h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-title h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <img src="figma:asset/9ccde57aeef17ec6f54727158dc02805a92859a5.png" alt="Logo">
+            </div>
+            
+            <!-- Navigation -->
+            <nav class="nav">
+                <button class="nav-button" onclick="navigateTo('home')">HOME</button>
+                <button class="nav-button" onclick="navigateTo('casos')">CASOS DE ÉXITO</button>
+                <button class="nav-button" onclick="navigateTo('disenos')">DISEÑOS</button>
+                <button class="nav-button" onclick="navigateTo('contacto')">CONTACTO</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="main-container">
+            <!-- Left Column - Text Content -->
+            <div class="content">
+                <!-- Hero Title -->
+                <div class="hero-title">
+                    <h1>Adquiere un <span class="underline">diseño</span></h1>
+                    <h2>personalizado para tu equipo</h2>
+                </div>
+
+                <!-- Bullet Points -->
+                <div class="bullet-points">
+                    <div class="bullet-point">
+                        <span>•</span>
+                        <p>Pásame el escudo y patrocinadores y dime los colores que quieras usar y del diseño me encargo yo.</p>
+                    </div>
+                    <div class="bullet-point">
+                        <span>•</span>
+                        <p>O si tu ya tienes pensado uno sigo tus instrucciones para crear la camiseta que tienes en mente.</p>
+                    </div>
+                </div>
+
+                <!-- Pricing and CTA -->
+                <div class="pricing-cta">
+                    <div class="pricing">
+                        <p>Por 19,99€ 3 diseños</p>
+                        <p>diferentes entre sí</p>
+                    </div>
+                    <button class="cta-button" onclick="requestDesign()">
+                        Quiero un diseño personalizado
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Column - Jersey Image -->
+            <div class="image-container">
+                <img src="figma:asset/76ee1612a58fa87fa2af8dd840d0393921a9c6c5.png" alt="Diseños de camisetas personalizadas">
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Navigation functions
+        function navigateTo(section) {
+            console.log('Navegando a:', section);
+            // Aquí puedes agregar la lógica de navegación
+            // Por ejemplo, scroll a secciones o cambio de página
+        }
+        
+        function requestDesign() {
+            console.log('Solicitando diseño personalizado');
+            // Aquí puedes agregar la lógica para el formulario de contacto
+            // Por ejemplo, abrir un modal o redirigir a un formulario
+            alert('¡Gracias por tu interés! Te contactaremos pronto para tu diseño personalizado.');
+        }
+    </script>
+</body>
+</html>
